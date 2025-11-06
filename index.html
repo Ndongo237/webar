@@ -1,0 +1,19 @@
+cat > index.html << 'EOF'
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Webar - Site Statique</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Bienvenue sur <span>Webar</span></h1>
+    <p>Un site statique simple, servi via Nginx dans un conteneur Docker.</p>
+    <button onclick="alert('Hello from Webar!')">Cliquez-moi</button>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
+EOF
